@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 2 | MTOS 的地址和钥匙进生产启动必填项;未配置不再静默返回 | PR 已开,等 Lui 做生产侧步骤 | Lui | [guesty-data-sync#10](https://github.com/Yichuan97/guesty-data-sync/pull/10)。合并前要在生产确认这两项已配;另需对一遍 12-10 以来 HKOS 维修上报和 MTOS 工单,确认没有已丢的 |
 | 5 | 失败通知到飞书群 + 第一版报到表 | PR 已开,等 Lui 做生产侧步骤 | Lui | [guesty-data-sync#10](https://github.com/Yichuan97/guesty-data-sync/pull/10)(报到表 + 主分支失败告警)、[MTOS#7](https://github.com/Yichuan97/MTOS/pull/7)(master CI 失败告警)。飞书机器人地址只放配置/环境变量,不进仓库 |
-| 1 | 新备份方案 + 恢复演练一次 | 等 Lui 决定新方案 | Lui | 第一号风险:9-17 以后没有自动整库备份,唯一一份是 12-16 手动跑的;`guesty_webhook_events` 约 35GB 要单独考虑;HKOS 照片不在任何备份里。见方案 10.8 节 |
+| 1 | 新备份方案 + 恢复演练一次 | 方案已出(12-18),等 Lui 选形态和存放位置 | Lui | 方案:[新备份方案选型](https://claude.ai/artifact/QpKAQ54iGJtcfPPX8wv77T)。推荐分层备份(核心库每日全量 + `guesty_webhook_events` 每日增量日包 + 照片每小时增量)放 Cloudflare R2,加密 + 30 天删除锁,约 $2/月。动手前请 Lui 在生产机跑文档第 7 节 5 条只读命令(磁盘、12-16 备份大小、大表按月体积、照片卷大小、Drive 容量)。新发现:MTOS 的照片卷也不在任何备份里;HKOS 超 90 天照片自 10-19 起在被永久删除 |
 | 3 | 建 GitHub 组织 + 锁主分支 | 等 Lui 决定 | Lui | 锁之前要先:推完生产机上没推的提交、检查修绿、检查任务名改成固定名。见 runbook 0 号准备 |
 | 4 | 收回生产机上的全权限 GitHub 令牌 | 已推迟 | — | 等开发搬离生产机(第 1 阶段)后再做;做之前第 3 件锁住的分支在生产机上仍能被推开 |
 
