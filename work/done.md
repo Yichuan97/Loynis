@@ -8,6 +8,7 @@
 
 | 完成日期 | 事项 | 产出 / 说明 |
 |---|---|---|
+| 2026-12-18 | 行业动态分享第 1 期 | [`learning/2026-12-18-industry-trends.md`](../learning/2026-12-18-industry-trends.md) |
 | 2026-12-18 | 建立工作跟踪:独立仓库 `Yichuan97/Loynis` 的 `work/` | 本文件夹。最初放在 GDC_Reconstruct([PR #1](https://github.com/Yichuan97/GDC_Reconstruct/pull/1),已关闭),Lui 要求单独成项目后搬来 |
 | 2026-12-18 | 通读 GDC_Reconstruct,梳理已定 / 在途 / 悬而未决的事项 | [GDC_Reconstruct 读后梳理](https://claude.ai/code/artifact/efc8156a-29d6-45c0-a5c6-7190ff72498b) |
 | 2026-12-18 | 三个仓库接入项目 | guesty-data-sync、MTOS、GDC_Reconstruct |
