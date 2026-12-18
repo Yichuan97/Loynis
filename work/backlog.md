@@ -34,3 +34,5 @@
 | `open-issues.md` 回填(13 条待拍板事项) | 不急 | [`open-issues.md`](https://github.com/Yichuan97/GDC_Reconstruct/blob/main/open-issues.md) |
 | 三个仓库要不要合并 | 第 2 阶段结束后评估一次 | 方案 10.2 节 |
 | MTOS 独立生产域名跳转期结束后删除 | 改挂 GDC 网址后三个月 | 方案 10.2 节 |
+| 行业分享第 1 期 · 三条待 Lui 决定:`python-jose` 换 PyJWT(碰登录,红色)、CLAUDE.md 一次性瘦身还是维持"只减不增"、备份选型把"工具有人维护"列为判据 | 等 Lui 定 | [第 1 期](../learning/2026-12-18-industry-trends.md) 第 3、4、5 条 |
+| 行业分享第 1 期 · 不需要决定、并进现有阶段的:红色路径补 `.claude/**` 等(第 2 阶段)、开发位置里 AI 拿不到生产凭据(第 1 阶段)、Actions 锁文件(随第 0 阶段第 3 件)、锁死 GDC 两个没锁版本的包(随下一次 GDC 改动) | 随对应阶段 | 同上,第 1、2、6、7 条 |
